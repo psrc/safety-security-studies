@@ -249,14 +249,5 @@ Set `SURVEY_PROJECT_ROOT` when running from outside the repository and the proje
 ## Related Documentation
 
 - Individual analysis README files in each `analyses/special-needs/*/` subdirectory
-- [Factor analysis report](analyses/special-needs/factor-analysis/factor-analysis.qmd)
-- [Latent class analysis report](analyses/special-needs/latent-class-analysis/latent-class-analysis.qmd)
-- [Linear regression report](analyses/special-needs/linear-regression/section5-regression.qmd)
-- [Ordinal regression report](analyses/special-needs/ordinal-regression/ordinal-regression.qmd)
-- [Propensity score matching report](analyses/special-needs/propensity-score-matching/propensity-score-matching.qmd)
 - [Paired tradeoff report](analyses/special-needs/paired-tradeoff-analysis/paired-tradeoff-analysis.qmd)
 - [Section-index report](analyses/special-needs/section-index/section_index.qmd)
-- [Disability response comparison](analyses/special-needs/disability-response-comparison.qmd)
-- Factor analysis methods: See `analyses/special-needs/factor-analysis/README.md`
-- Latent class methodology: See `analyses/special-needs/latent-class-analysis/README.md`
-- Section index theory: See `analyses/special-needs/section-index/README.md`
